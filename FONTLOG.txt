@@ -38,6 +38,11 @@ ChangeLog
 Detailed release notes are on the GitHub Releases page:
 https://github.com/kkratterf/sunday-serif/releases
 
+v0.5.0 (10 December 2026)
+- Accented letters now always match their base letter: à and â used
+  an older a, and è é ê î ô ù û and their capitals were slightly off.
+  They are now built from the base letter and the accent.
+
 v0.4.0 (16 November 2026)
 - New glyph: the Sunday flower at U+273F. Type :sunday: and the liga
   feature turns it into the flower. Same shape in every weight, and it
