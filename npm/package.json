@@ -6,10 +6,10 @@
   "homepage": "https://sunday-serif.kkratter.com",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/kkratterf/sunday-serif.git",
+    "url": "git+https://github.com/joinsunday/sunday-serif.git",
     "directory": "npm"
   },
-  "bugs": "https://github.com/kkratterf/sunday-serif/issues",
+  "bugs": "https://github.com/joinsunday/sunday-serif/issues",
   "license": "OFL-1.1",
   "author": "Federico Kratter Thaler",
   "type": "module",

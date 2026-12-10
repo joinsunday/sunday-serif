@@ -5,9 +5,9 @@
 <p align="center">
   <a href="https://sunday-serif.kkratter.com/">Website</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/kkratterf/sunday-serif">GitHub</a>
+  <a href="https://github.com/joinsunday/sunday-serif">GitHub</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/kkratterf/sunday-serif/releases/latest">Desktop fonts</a>
+  <a href="https://github.com/joinsunday/sunday-serif/releases/latest">Desktop fonts</a>
   &nbsp;·&nbsp;
   <a href="#license">OFL 1.1</a>
 </p>
