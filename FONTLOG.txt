@@ -38,6 +38,10 @@ ChangeLog
 Detailed release notes are on the GitHub Releases page:
 https://github.com/kkratterf/sunday-serif/releases
 
+v0.5.1 (10 December 2026)
+- Same fonts as v0.5.0, now also on npm: the package points at the
+  joinsunday/sunday-serif repository.
+
 v0.5.0 (10 December 2026)
 - Accented letters now always match their base letter: à and â used
   an older a, and è é ê î ô ù û and their capitals were slightly off.
