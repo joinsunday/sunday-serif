@@ -26,6 +26,8 @@ build: .venv/.ok
 variable: .venv/.ok
 	$(PY) scripts/build.py --only-variable
 
+# check_accents.py fails when an accented letter is not built from its base letter.
+#
 # interpolation_issues is left out of the variable fonts on purpose: it matches every
 # contour of every master pairwise, and the Worn Print grain (a few hundred small holes per
 # glyph) makes that run for hours. It only ever WARNs, and fontmake already refuses masters
@@ -37,7 +39,8 @@ variable: .venv/.ok
 # - overlapping_path_segments and interpolation_issues compare outline segments pairwise;
 #   with about a thousand grain dots per glyph they run for hours. The dots are generated
 #   by scripts/grain_blur.py and overlap on purpose.
-test: .venv-qa/.ok
+test: .venv/.ok .venv-qa/.ok
+	$(PY) scripts/check_accents.py
 	mkdir -p build/fontbakery
 	$(QA) check-universal fonts/variable/SundaySerif\[*.ttf fonts/variable/SundaySerif-Italic\[*.ttf -l FAIL --succinct --html build/fontbakery/variable.html \
 		-x interpolation_issues
